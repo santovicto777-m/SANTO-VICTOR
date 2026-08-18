@@ -1,0 +1,137 @@
+{
+  "paginas": {
+    "livros": {
+      "titulo": "Livros",
+      "categoria": "Biblioteca Geral",
+      "conteudo": "Olá! Seja Bem Vindo(a), este é um espaço de partilha de livros, aqui você encontra livros fidedignos, cristãos atuais ou até mesmo antigos. Neste espaço você também pode compartilhar livros quer seja de tua autoria ou mesmo de outros autores, desde que seja conteúdo cristão e verdadeiro.",
+      "itens": [
+        {
+          "titulo": "A Bíblia Sagrada",
+          "descricao": "A palavra de Deus, fonte de toda sabedoria e verdade."
+        },
+        {
+          "titulo": "Comentários Bíblicos",
+          "descricao": "Estudos profundos sobre as escrituras sagradas."
+        },
+        {
+          "titulo": "Livros de Doutrina",
+          "descricao": "Conteúdo que aprofunda o conhecimento da fé cristã."
+        }
+      ]
+    },
+    "revistas": {
+      "titulo": "Revistas e Artigos",
+      "categoria": "Biblioteca Geral",
+      "conteudo": "Olá! Seja Bem Vindo(a), este é um espaço de partilha de revistas e artigos, aqui você encontra conteúdos fidedignos, cristãos atuais ou até mesmo antigos. Neste espaço você também pode compartilhar revistas e artigos quer seja de tua autoria ou mesmo de outros autores, desde que seja conteúdo cristão e verdadeiro.",
+      "itens": [
+        {
+          "titulo": "Revista Cristã Mensal",
+          "descricao": "Publicações mensais com temas de interesse cristão."
+        },
+        {
+          "titulo": "Artigos de Reflexão",
+          "descricao": "Textos profundos sobre espiritualidade e fé."
+        },
+        {
+          "titulo": "Testemunhos",
+          "descricao": "Histórias inspiradoras de vida cristã."
+        }
+      ]
+    },
+    "eventos": {
+      "titulo": "Eventos",
+      "categoria": "Comunidade",
+      "conteudo": "Aqui você encontra informações sobre os principais eventos cristãos, reuniões, estudos bíblicos e missões evangelísticas. Participe da nossa comunidade!",
+      "itens": [
+        {
+          "titulo": "Culto Dominical",
+          "descricao": "Culto de adoração todos os domingos."
+        },
+        {
+          "titulo": "Grupo de Oração",
+          "descricao": "Encontros de intercessão e comunhão."
+        },
+        {
+          "titulo": "Escola Bíblica",
+          "descricao": "Estudo estruturado das escrituras sagradas."
+        }
+      ]
+    },
+    "musicas": {
+      "titulo": "Músicas Cristãs",
+      "categoria": "Passa Tempos",
+      "conteudo": "Uma coleção de músicas cristãs para inspirar sua fé e fortalecer sua comunhão com Deus.",
+      "itens": [
+        {
+          "titulo": "Hinos Tradicionais",
+          "descricao": "Clássicos da música cristã que atravessam gerações."
+        },
+        {
+          "titulo": "Louvores Contemporâneos",
+          "descricao": "Músicas modernas de adoração e louvor."
+        },
+        {
+          "titulo": "Cânticos de Missões",
+          "descricao": "Músicas que inspiram o trabalho evangelístico."
+        }
+      ]
+    },
+    "estudos": {
+      "titulo": "Estudo Bíblico",
+      "categoria": "Passa Tempos",
+      "conteudo": "Aprofunde seu conhecimento das escrituras através de estudos estruturados e análises detalhadas.",
+      "itens": [
+        {
+          "titulo": "Leitura Diária",
+          "descricao": "Passagens bíblicas comentadas para meditação diária."
+        },
+        {
+          "titulo": "Estudos Temáticos",
+          "descricao": "Análise profunda de temas específicos da Bíblia."
+        },
+        {
+          "titulo": "Metodologia de Estudo",
+          "descricao": "Técnicas para estudar a Bíblia com efetividade."
+        }
+      ]
+    },
+    "artes": {
+      "titulo": "Artes Cristãs",
+      "categoria": "Passa Tempos",
+      "conteudo": "Expressões artísticas que refletem a beleza e a verdade da mensagem cristã.",
+      "itens": [
+        {
+          "titulo": "Pinturas Religiosas",
+          "descricao": "Obras de arte que retratam momentos bíblicos."
+        },
+        {
+          "titulo": "Poesia Cristã",
+          "descricao": "Versos que expressam fé e devoção."
+        },
+        {
+          "titulo": "Criações Digitais",
+          "descricao": "Arte moderna com mensagem espiritual."
+        }
+      ]
+    },
+    "missoes": {
+      "titulo": "Missões Evangélicas",
+      "categoria": "Passa Tempos",
+      "conteudo": "Conheça nossos trabalhos missionários e como você pode participar da grande comissão.",
+      "itens": [
+        {
+          "titulo": "Projetos Locais",
+          "descricao": "Trabalhos na comunidade local de Huambo."
+        },
+        {
+          "titulo": "Trabalhos Internacionais",
+          "descricao": "Missões em diferentes países e continentes."
+        },
+        {
+          "titulo": "Como Participar",
+          "descricao": "Informações sobre como se envolver com as missões."
+        }
+      ]
+    }
+  }
+}

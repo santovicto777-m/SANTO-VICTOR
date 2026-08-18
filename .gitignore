@@ -1,0 +1,121 @@
+# .gitignore - Arquivos e pastas a ignorar no Git
+
+# Ambiente Virtual
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+comunidade_crista.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+*.pot
+
+# Variáveis de Sistema
+*.pid
+
+# Arquivos Temporários
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Node (se usar npm)
+node_modules/
+package-lock.json
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Caches
+*.cache
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Arquivos de Backup
+*.bak
+*.backup
+*.orig
+
+# Arquivos Compilados
+*.pyc
+*.pyo
+
+# Uploads do Usuário
+uploads/
+user_uploads/
+
+# Configurações Pessoais
+config.local.py
+settings.local.py
+
+# Arquivos Sensíveis
+secrets.json
+credentials.json
+apikeys.json
+
+# Arquivos de Compilação
+*.o
+*.a
+*.so
+
+# Distribuições Python
+.Python
+dist/
+build/
+*.egg-info/

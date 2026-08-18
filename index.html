@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notícias Cristãs</title>
+    <meta
+      name="description"
+      content="Um site pessoal simples, bonito e fácil de personalizar."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">O CRISTÃO E A VERDADE</div>
+        
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Revistas e Artigos</a>
+        <a href="#postar" class="menu-post">📤 Publique o teu Conteúdo</a>
+        <a href="#Notícias">Notícias de Última Hora</a>
+        <a href="#contato">Outros</a>
+      </nav>
+
+      <div class="auth-buttons">
+        <button id="loginBtn" class="button-auth login">🔐 Entrar</button>
+        <button id="registerBtn" class="button-auth register">📝 Criar Conta</button>
+        <div id="userProfile" class="user-profile" style="display: none;">
+          <img id="userAvatar" src="" alt="Avatar" class="avatar-small">
+          <span id="userName"></span>
+          <button id="chatBtn" class="button-chat">💬 Chat</button>
+          <button id="logoutBtn" class="button-logout">Sair</button>
+        </div>
+      </div>
+
+      <button id="themeToggle" class="theme-button" aria-label="Mudar tema">
+        🌙
+      </button>
+    </header>
+    
+      <main>
+      <section id="inicio" class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Bem-vindo(a)</p>
+          <h1>Olá, eu sou o <span>Ir. Victor</span></h1>
+          <p class="lead">
+            Este é um espaço informativo cristão, criado não só para a publicação de conteúdo religioso actual, mas também para compartilhar ideias, projetos,
+            momentos importantes da sua vida, porpocionando assim um ambiente de troca de conhecimento e inspiração resultando no fortalecimento da fé e na construção de uma comunidade mais unida e solidária. lucas 10:17 E voltaram os setenta com alegria, dizendo: Senhor, até os demônios se nos sujeitam em teu nome.
+          </p>
+
+          <div class="actions">
+            <a href="#sobre" class="button primary">Ver mais</a>
+            <a href="#contato" class="button secondary">Falar comigo</a>
+          </div>
+        </div>
+
+        <aside class="hero-card card">
+          <h2>Resumo</h2>
+          <ul>
+            <li>📌 Espaço de Textemunhos Cristãos</li>
+            <li>📚 Compartilhamentos de Livros, Revistas, Artigos e Outros</li>
+            <li>    OBS: Só conteúodos Cristãos e Verdadeiros!</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="sobre" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Biblioteca Geral</p>
+          <h2>A Literatura Cristã</h2>
+        </div>
+
+        <div class="content-buttons">
+          <button class="btn-content" data-page="livros">📖 Livros</button>
+          <button class="btn-content" data-page="revistas">📰 Revistas e Artigos</button>
+          <button class="btn-content" data-page="eventos">🎯 Eventos</button>
+        </div>
+
+        <div id="pagina-conteudo" class="info-grid">
+          <article class="card">
+            <h3 id="titulo-conteudo">Selecione um tópico</h3>
+            <p id="descricao-conteudo">
+              Clique em um dos botões acima para explorar nosso conteúdo cristão.
+            </p>
+            <div id="itens-conteudo"></div>
+          </article>
+        </div>
+      </section>
+
+         <section id="Notícias" class="section"> 
+         <div class="section-title">
+         <p class="eyebrow">Notícias</p>
+         <h2>O Mundo Cristão</h2>
+         </div>
+
+         <div class="info-grid">
+         <article class="card">
+          <h3>Notícias Recentes</h3>
+           <p>
+               Acompanhe as últimas notícias do mundo cristão e de nossa comunidade.
+          </p>
+         </article>
+         </div>
+         </section>
+  
+         <section id="Passa Tempos" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Passa Tempos</p>
+          <h2>Coisas que talvez gostes</h2>
+        </div>
+
+        <div class="tags">
+          <button class="btn-content tag-btn" data-page="musicas">🎵 Músicas</button>
+          <button class="btn-content tag-btn" data-page="estudos">📚 Estudo Bíblico</button>
+          <button class="btn-content tag-btn" data-page="artes">🎨 Artes Cristãs</button>
+          <button class="btn-content tag-btn" data-page="missoes">✝️ Missões Evangélicas</button>
+        </div>
+
+        <div id="pagina-conteudo-passa-tempos" class="info-grid" style="margin-top: 24px;">
+          <article class="card">
+            <h3 id="titulo-conteudo-passa">Selecione um tópico</h3>
+            <p id="descricao-conteudo-passa">
+              Clique em um dos botões acima para explorar nosso conteúdo.
+            </p>
+            <div id="itens-conteudo-passa"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SEÇÃO DE POSTAGEM DE CONTEÚDO -->
+      <section id="postar" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Compartilhe sua Fé</p>
+          <h2>Poste seu Conteúdo Cristão</h2>
+        </div>
+
+        <div class="card post-form-container">
+          <p class="info-box">
+            ✝️ Bem-vindo! Compartilhe conteúdos cristãos e lícitos que inspirem nossa comunidade. 
+            Todos os posts serão moderados para garantir conformidade com os valores cristãos.
+          </p>
+
+          <form id="postForm" class="post-form">
+            <div class="form-group">
+              <label for="postTitle">Título do Conteúdo *</label>
+              <input
+                id="postTitle"
+                type="text"
+                placeholder="Ex: Testemunho de Conversão, Reflexão Bíblica..."
+                maxlength="200"
+                required
+                aria-label="Título do post"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="postCategory">Categoria *</label>
+              <select id="postCategory" required aria-label="Categoria do post">
+                <option value="">Selecione uma categoria</option>
+                <option value="Testemunho">📖 Testemunho</option>
+                <option value="Inspiração">✨ Inspiração e Reflexão</option>
+                <option value="Artigos">📰 Artigos Cristãos</option>
+                <option value="Estudos">📚 Estudos Bíblicos</option>
+                <option value="Eventos">🎯 Eventos da Comunidade</option>
+                <option value="Oração">🙏 Pedidos de Oração</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="postContent">Conteúdo *</label>
+              <textarea
+                id="postContent"
+                placeholder="Compartilhe seu conteúdo... (Máximo 5000 caracteres)"
+                maxlength="5000"
+                rows="8"
+                required
+                aria-label="Conteúdo do post"
+              ></textarea>
+              <small id="charCount">0/5000 caracteres</small>
+            </div>
+
+            <div class="form-group">
+              <label for="postImage">Imagem (opcional)</label>
+              <input
+                id="postImage"
+                type="url"
+                placeholder="https://exemplo.com/imagem.jpg"
+                aria-label="URL da imagem"
+              />
+              <small>Cole a URL de uma imagem (JPG, PNG)</small>
+            </div>
+
+            <div class="form-group">
+              <label for="postDocument">📄 Anexar Documento (opcional)</label>
+              <input
+                id="postDocument"
+                type="file"
+                accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx"
+                aria-label="Anexar documento"
+              />
+              <small>Formatos aceitos: PDF, Word (.doc, .docx), Excel (.xls, .xlsx), PowerPoint (.ppt, .pptx)</small>
+              <small id="fileSize"></small>
+            </div>
+
+            <div class="form-group checkbox">
+              <input
+                id="agreeTerms"
+                type="checkbox"
+                required
+                aria-label="Concordo com os termos"
+              />
+              <label for="agreeTerms">
+                Confirmo que este conteúdo é apropriado, cristão e lícito ✓
+              </label>
+            </div>
+
+            <button type="submit" class="button primary" id="submitPostBtn">
+              📤 Compartilhar Conteúdo
+            </button>
+            <span id="postStatus" class="status-message"></span>
+          </form>
+        </div>
+      </section>
+
+      <!-- SEÇÃO DE CONTEÚDOS POSTADOS -->
+      <section id="posts-section" class="section">
+        <div class="section-title">
+          <p class="eyebrow">Comunidade</p>
+          <h2>Conteúdos Compartilhados</h2>
+        </div>
+
+        <div id="postsList" class="posts-grid">
+          <article class="card">
+            <p>Carregando conteúdos da comunidade...</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card checklist">
+          <div class="checklist-header">
+            <div>
+              <p class="eyebrow">Comentários Temporários</p>
+              <h2>O Tesouro</h2>
+            </div>
+          </div>
+
+          <form id="taskForm" class="task-form">
+            <input
+              id="taskInput"
+              type="text"
+              placeholder="Adicionar uma nova ideia..."
+              aria-label="Adicionar tarefa"
+            />
+            <button type="submit">Adicionar</button>
+          </form>
+
+          <ul id="taskList" class="task-list" aria-live="polite"></ul>
+        </div>
+      </section>
+
+      <section id="contato" class="section contact">
+        <div class="section-title">
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos conversar</h2>
+        </div>
+
+        <div class="contact-box card">
+          <p>Email: santovictor777@gmail.com</p>
+          <p>Localização: Huambo-Angola, Santo António</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Huambo-Angola, Bairro Santo António </p>
+      <p>
+        Desenvolvido
+        por António Victor dos Santos Jorge.
+      </p>
+      <p>
+        Empresa> Hel Technology Service Lda, Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <!-- ========== MODAIS DE AUTENTICAÇÃO ========== -->
+
+    <!-- MODAL DE LOGIN -->
+    <div id="loginModal" class="modal">
+      <div class="modal-content auth-modal">
+        <button class="modal-close">&times;</button>
+        <div class="modal-header">
+          <h2>🔐 Entrar na Comunidade</h2>
+          <p>Acesse sua conta para participar</p>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <div class="form-group">
+            <label for="loginUsername">Usuário ou Email *</label>
+            <input
+              id="loginUsername"
+              type="text"
+              placeholder="Seu usuário ou email"
+              required
+              aria-label="Usuário ou email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Senha *</label>
+            <input
+              id="loginPassword"
+              type="password"
+              placeholder="Sua senha"
+              required
+              aria-label="Senha"
+            />
+          </div>
+
+          <button type="submit" class="button primary full-width">
+            🔐 Entrar
+          </button>
+
+          <p class="form-divider">OU</p>
+
+          <p class="form-switch">
+            Não tem conta? <button type="button" id="switchToRegister" class="link-button">Criar agora</button>
+          </p>
+
+          <span id="loginStatus" class="status-message"></span>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL DE REGISTRO -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content auth-modal">
+        <button class="modal-close">&times;</button>
+        <div class="modal-header">
+          <h2>📝 Criar Conta</h2>
+          <p>Junte-se à nossa comunidade cristã</p>
+        </div>
+
+        <form id="registerForm" class="auth-form">
+          <div class="form-group">
+            <label for="registerUsername">Usuário *</label>
+            <input
+              id="registerUsername"
+              type="text"
+              placeholder="Escolha um usuário (3-20 caracteres)"
+              minlength="3"
+              maxlength="20"
+              required
+              aria-label="Usuário"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email *</label>
+            <input
+              id="registerEmail"
+              type="email"
+              placeholder="seu@email.com"
+              required
+              aria-label="Email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerFullName">Nome Completo (opcional)</label>
+            <input
+              id="registerFullName"
+              type="text"
+              placeholder="Seu nome completo"
+              maxlength="120"
+              aria-label="Nome completo"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword">Senha *</label>
+            <input
+              id="registerPassword"
+              type="password"
+              placeholder="Mínimo 6 caracteres"
+              minlength="6"
+              required
+              aria-label="Senha"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerPasswordConfirm">Confirmar Senha *</label>
+            <input
+              id="registerPasswordConfirm"
+              type="password"
+              placeholder="Repita a senha"
+              minlength="6"
+              required
+              aria-label="Confirmar senha"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerAvatar">Foto de perfil (opcional)</label>
+            <input
+              id="registerAvatar"
+              type="file"
+              accept="image/png,image/jpeg,image/jpg,image/webp,image/gif"
+              aria-label="Foto de perfil"
+            />
+            <small>Formatos aceitos: PNG, JPG, JPEG, WEBP, GIF</small>
+          </div>
+
+          <div class="form-group checkbox">
+            <input
+              id="agreeRegisterTerms"
+              type="checkbox"
+              required
+              aria-label="Concordo com os termos"
+            />
+            <label for="agreeRegisterTerms">
+              Concordo com os termos e valores cristãos da comunidade ✓
+            </label>
+          </div>
+
+          <button type="submit" class="button primary full-width">
+            📝 Criar Conta
+          </button>
+
+          <p class="form-divider">OU</p>
+
+          <p class="form-switch">
+            Já tem conta? <button type="button" id="switchToLogin" class="link-button">Entrar aqui</button>
+          </p>
+
+          <span id="registerStatus" class="status-message"></span>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========== WIDGET DE CHAT ========== -->
+
+    <div id="chatWidget" class="chat-widget">
+      <!-- Chat Minimizado -->
+      <div id="chatMinimized" class="chat-minimized">
+        <button id="chatToggle" class="chat-toggle-btn">
+          💬 <span id="chatBadge" class="badge" style="display: none;">1</span>
+        </button>
+      </div>
+
+      <!-- Chat Expandido -->
+      <div id="chatExpanded" class="chat-expanded" style="display: none;">
+        <div class="chat-header">
+          <div class="chat-title">
+            <h3 id="chatTitle">Chat Comunitário</h3>
+            <span id="chatSubtitle" class="chat-subtitle">Comunidade Global</span>
+          </div>
+          <div class="chat-controls">
+            <button id="chatTypeToggle" class="chat-type-btn" title="Alternar chat">🌍</button>
+            <button id="chatMinimizeBtn" class="chat-minimize-btn">−</button>
+          </div>
+        </div>
+
+        <!-- Lista de Usuários (Chat Privado) -->
+        <div id="usersList" class="users-list" style="display: none;">
+          <div class="users-search">
+            <input
+              id="userSearchInput"
+              type="text"
+              placeholder="Procurar usuário..."
+              class="search-input"
+            />
+          </div>
+          <div id="usersContainer" class="users-container"></div>
+        </div>
+
+        <!-- Área de Mensagens -->
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <!-- Input de Mensagem -->
+        <form id="chatForm" class="chat-form">
+          <input
+            id="chatInput"
+            type="text"
+            placeholder="Digite uma mensagem..."
+            maxlength="1000"
+            class="chat-input"
+            required
+          />
+          <button type="submit" class="chat-send-btn">📤</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
